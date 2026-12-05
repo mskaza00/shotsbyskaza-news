@@ -1,0 +1,19 @@
+{
+  "title": "Team A beats Team B, 00-00, in [competition]",
+  "summary": "One sentence that says what happened and why it mattered.",
+  "category": "Football",
+  "date": "2026-00-00",
+  "author": "Matthew Skaza",
+  "photosBy": "Matthew Skaza",
+  "dateline": "CITY, Mass.",
+  "cover": "display/sports/FILENAME.webp",
+  "coverAlt": "Describe what is in the photo",
+  "coverCaption": "Player name (#) does what, vs. Team B. Photo: Matthew Skaza",
+  "body": [
+    "Lead paragraph: who won, the score, where and when.",
+    "Second paragraph: the moment or stretch that decided the game.",
+    { "img": "display/sports/FILENAME.webp", "alt": "Describe the photo", "caption": "Who, doing what. Photo: Matthew Skaza" },
+    "Details: key plays, numbers you checked against the official stat sheet or the coach, and what is next for each team."
+  ],
+  "gallery": ["display/sports/FILENAME.webp", "display/sports/FILENAME.webp"]
+}

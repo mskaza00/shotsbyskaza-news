@@ -1,1 +1,115 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shots by Skaza News</title><meta name="description" content="Photo-led Massachusetts high school sports coverage by Matthew Skaza."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body><main class="wrap" id="root"></main><script src="app.js"></script><script>home()</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShotsBySkaza | Sports, Portrait &amp; Event Photography</title>
+<meta name="description" content="ShotsBySkaza — sports, portrait, and event photography by Matthew Skaza, based in Western Massachusetts.">
+<link rel="icon" type="image/png" href="shotsbyskazalogo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="grain"></div>
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="index.html">
+<img src="shotsbyskazalogo.png" alt="ShotsBySkaza logo">
+<span>ShotsBySkaza</span>
+</a>
+<nav>
+<ul class="site-nav" id="siteNav">
+<li><a href="index.html" aria-current="page">Home</a></li>
+<li class="dropdown">
+<button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">Portfolios <span class="caret">▾</span></button>
+<div class="dropdown-menu">
+<a href="portraits.html">Portraits</a>
+<a href="events.html">Events</a>
+<a href="sports.html">Sports</a>
+</div>
+</li>
+<li><a href="gallery.html">Client Galleries</a></li>
+<li><a href="news/index.html">News</a></li>
+<li><a href="index.html#about">About</a></li>
+<li class="mobile-only-contact"><a href="mailto:mskaza.business@gmail.com">Contact</a></li>
+</ul>
+</nav>
+<div class="header-actions">
+<a class="icon-link" href="https://instagram.com/shotsbyskaza" target="_blank" rel="noopener" aria-label="ShotsBySkaza on Instagram">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
+</a>
+<a class="btn-contact" href="mailto:mskaza.business@gmail.com">Contact</a>
+<button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+<span></span><span></span><span></span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<section id="portfolio" class="gallery-lead">
+<div class="wrap">
+<div id="combined-gallery" class="masonry is-loading"></div>
+</div>
+</section>
+<section id="about" class="wrap about">
+<div>
+<p class="eyebrow">About</p>
+<h2>Behind The Lens</h2>
+</div>
+<div class="about-body">
+<p>Hi, I'm <strong>Matthew Skaza</strong>, a 18-year-old photographer based in Chicopee, Western Massachusetts. I specialize in sports photography while also capturing portraits and creative moments. With over two years of experience behind the camera, I focus on creating images that preserve meaningful moments.</p>
+
+<p>As a student-athlete and football captain, I bring an athlete's perspective to sports photography by understanding the emotion, preparation, and intensity behind every moment. I graduate in 2027 and study Information Support Services and Networking in the Technical Education program at Chicopee Comprehensive High School.</p>
+
+<p>I want to continue building my brand and my image as both a photographer and a student-athlete, so I'm excited to launch this website!</p>
+
+<p>My pricing depends on the event and sport. I offer sports photos for <strong>$5 for 5 photos</strong> or <strong>$7–$15 for the full gallery</strong>, depending on the location and event covered. Team packages are also available at a discounted rate of <strong>$6–$13 per player</strong>.</p>
+
+<p>I also create high-resolution sports graphics starting at <strong>$25 for one graphic</strong> and up to <strong>$60 for a three-graphic bundle</strong> (save 20%). Select athletic events may receive graphics at a discounted price or even free of charge.</p>
+
+<p>Finally, I offer personal portrait sessions.</p>
+
+<p><strong>$110 - Basic</strong></p>
+<p>1-hour photo session • 1 location • 25+ high-quality edited photos</p>
+
+<p><strong>$150 - Pro</strong></p>
+<p>1.5-hour photo session • 1 location • 35+ high-quality edited photos • 2 outfit changes</p>
+
+<p><strong>$175 - Deluxe</strong></p>
+<p>2-hour photo session • 2–4 locations • 55+ high-quality edited photos • Unlimited outfit changes • Option to split into two seasonal sessions (Summer/Fall/Winter)</p>
+
+<p><strong>$35 - Mini Session</strong></p>
+<p>15-minute session • 1 location • 15+ high-quality edited photos</p>
+
+<p>Prices above are a general guide — every shoot is different. <strong>Message me directly on <a href="https://instagram.com/shotsbyskaza" target="_blank" rel="noopener">Instagram</a> or via <a href="mailto:mskaza.business@gmail.com">email</a> for an exact quote</strong> or to talk through a custom package.</p>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<a class="email" href="mailto:mskaza.business@gmail.com">mskaza.business@gmail.com</a>
+<p class="copyright">© Matthew Skaza 2026</p>
+</footer>
+<div class="lightbox" id="lightbox" aria-hidden="true">
+<button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+<button class="lightbox-prev" id="lightboxPrev" aria-label="Previous photo">‹</button>
+<button class="lightbox-next" id="lightboxNext" aria-label="Next photo">›</button>
+<figure class="lightbox-figure">
+<img id="lightboxImg" src="" alt="">
+<figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+</figure>
+</div>
+<script src="js/main.js"></script>
+<script>
+  document.write('<scr' + 'ipt src="js/gallery-loader.js?t=' + Date.now() + '"></scr' + 'ipt>');
+</script>
+<script>
+sbsLoadCombinedGallery("combined-gallery", [
+{ path: "photos/sports", label: "Sports" },
+{ path: "photos/portraits", label: "Portraits" },
+{ path: "photos/events", label: "Events" }
+]);
+</script>
+</body>
+</html>
